@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+reports/
+.stryker-tmp/
+private/
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-*
+runs/*/work/
+.tirion/
+.DS_Store
